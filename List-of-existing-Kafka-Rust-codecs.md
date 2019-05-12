@@ -2,5 +2,5 @@ To analyze Kafka traffic, we need an async Rust-based Kafka codec. This page lis
 
 | Name         | Github Link                              | License | Pros | Cons | Other notes |
 |--------------|------------------------------------------|---------|------|------|-------------|
-| kafka-rust   | https://github.com/spicavigo/kafka-rust  | MIT     |      |      |             |
+| [kafka-rust](https://github.com/spicavigo/kafka-rust)   | https://github.com/spicavigo/kafka-rust  | MIT     |      |      |             |
 | rust-rdkafka | https://github.com/fede1024/rust-rdkafka | MIT     |      |      |             |
