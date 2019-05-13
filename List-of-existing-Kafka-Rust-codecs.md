@@ -4,3 +4,5 @@ To analyze Kafka traffic, we need an async Rust-based Kafka codec. This page lis
 |--------------|-----------------------------------|---------|-------------------|------|--------------|------|------|------|
 | [kafka-rust](https://github.com/spicavigo/kafka-rust)   | 340, 2018/03/16 | MIT | Blocking, using [TcpStream](https://doc.rust-lang.org/std/net/struct.TcpStream.html) internally at [network.rs](https://github.com/spicavigo/kafka-rust/blob/master/src/client/network.rs#L11)   | >= 0.8.2，0.9 partially supported | [kafka::client::KafkaClient](https://docs.rs/kafka/0.7.0/kafka/consumer/index.html)     |      | Using a blocking mechanism            |
 | [rust-rdkafka](https://github.com/fede1024/rust-rdkafka) | 255, 2019/04/28 | MIT | Async, based on tokio-rs | >= 0.8     |   |  |      |             |
+
+At a very first glimpse, `rust-rdkafka` may meet our requirement. It implements a Kafka codec in Rust internally and utilizes async TCP channel with `tokio-rs`.
