@@ -6,3 +6,6 @@ To analyze Kafka traffic, we need an async Rust-based Kafka codec. This page lis
 | [rust-rdkafka](https://github.com/fede1024/rust-rdkafka) | 255, 2019/04/28 | MIT | Async, based on tokio-rs | >= 0.8     | [producer](https://github.com/fede1024/rust-rdkafka/blob/master/examples/simple_producer.rs), [customer](https://github.com/fede1024/rust-rdkafka/blob/master/examples/simple_consumer.rs)    |  |      |             |
 
 At a very first glimpse, `rust-rdkafka` may meet our requirement. It implements a Kafka codec in Rust internally and utilizes async TCP channel with `tokio-rs`.
+
+Questions:
+* Is it fine to use `rust-rdkafka` as a dependency of Linkerd? Users of Linkerd may need to download `rust-rdkafka` when building Linkerd.
