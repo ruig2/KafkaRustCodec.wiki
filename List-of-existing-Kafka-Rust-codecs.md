@@ -7,5 +7,10 @@ To analyze Kafka traffic, we need an async Rust-based Kafka codec. This page lis
 
 At a very first glimpse, `rust-rdkafka` may meet our requirement. It implements a Kafka codec in Rust internally and utilizes async TCP channel with `tokio-rs`.
 
-Questions:
-* Is it fine to use `rust-rdkafka` as a dependency of Linkerd? Users of Linkerd may need to download `rust-rdkafka` when building Linkerd.
+Discussion on Slack (Slack link: https://linkerd.slack.com/archives/CGR48L815/p1557784174019000):
+
+Using `rust-rdkafka` as a dependency of Linkerd may bring us some trouble:
+* It is wrapping of the C library `librdkafka`, so the Linkerd users need to have C compiler such as `gcc` and thus have compatibility issues. A pure Rust implementation would be preferred instead of C.
+* Our scenario is proxying, that means we need a **Kafka wire protocol** instead of a full Kafka client. That means we would receive TCP traffic and then decode it rather than sending new Kafka requests/responses. And a full Kafka client can be overkill here.
+* A pure codec rather than a full client would be nicer for us. We may refer to parts of the client code, and it is likely that we need to implement our own codec in the end.
+
