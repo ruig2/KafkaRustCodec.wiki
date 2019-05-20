@@ -1,8 +1,11 @@
-# Plan for the current week (2019/05/12 - 2019/05/18)
+# Plan for the current week (2019/05/19 - 2019/05/26)
 
 * Make a very first decision about Kafka codec (which Kafka client to apply, or we need to implement our own codec).
 
 # Past weeks
+
+## 2019/05/12 - 2019/05/18
+* Learning Linkerd code base.
 
 ## 2019/05/06 - 2019/05/11
 
