@@ -2,6 +2,8 @@
 
 * Make a very first decision about Kafka codec (which Kafka client to apply, or we need to implement our own codec).
 
+* Sent a very first PR to the `linkerd-proxy` repo at https://github.com/linkerd/linkerd2-proxy/pull/260 . Very detailed comments are given. Let's summarize the general rules when contributing to `linkerd` repo: [sign-off the Git commits](https://probot.github.io/apps/dco/), [use Rustfmt to format the codes](https://github.com/rust-lang/rustfmt), and [create PR as a draft when not intending to merge](https://github.blog/2019-02-14-introducing-draft-pull-requests/).
+
 # Past weeks
 
 ## 2019/05/19 - 2019/05/26
