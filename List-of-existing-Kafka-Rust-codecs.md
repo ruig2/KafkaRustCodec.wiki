@@ -1,3 +1,7 @@
+# Update on May 30, 2019
+
+* kafka-rust doesn't implement all Kafka request/responses: [details on the internal implementation](https://github.com/spicavigo/kafka-rust/blob/c58cf5f30b35fad6ab163416d51d2b99a30da9c2/src/protocol/mod.rs#L37)
+
 To analyze Kafka traffic, we need an async Rust-based Kafka codec. This page lists a few existing Kafka Rust codecs and their pros and cons.
 
 | Name         | Github Stars and last commit date | License | async or blocking | Supported Kafka Version | Example Code | Pros | Cons | Other notes |
