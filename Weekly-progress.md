@@ -1,6 +1,8 @@
 # Plan for the current week (2019/05/27 - 2019/06/03)
 
-* Make a very first decision about Kafka codec (which Kafka client to apply, or we need to implement our own codec).
+* [Still in progress]: work on a simple codec to decode API Versions Request. The related branch is at https://github.com/ruig2/KafkaRustCodec/tree/rui/request_api_versions .
+
+* Make a very first decision about Kafka codec (which Kafka client to apply, or we need to implement our own codec) => we need to implement our own because existing ones are not super suitable to our situation.
 
 * Sent a very first PR to the `linkerd-proxy` repo at https://github.com/linkerd/linkerd2-proxy/pull/260 . Very detailed comments are given. Let's summarize the general rules when contributing to `linkerd` repo: [sign-off the Git commits](https://probot.github.io/apps/dco/), [use Rustfmt to format the codes](https://github.com/rust-lang/rustfmt), and [create PR as a draft when not intending to merge](https://github.blog/2019-02-14-introducing-draft-pull-requests/).
 
