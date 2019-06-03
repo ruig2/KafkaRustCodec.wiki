@@ -1,6 +1,6 @@
 # Plan for the current week (2019/05/27 - 2019/06/03)
 
-* [Still in progress]: work on a simple codec to decode API Versions Request. The related branch is at https://github.com/ruig2/KafkaRustCodec/tree/rui/request_api_versions .
+* [Still in progress]: work on a simple codec to decode API Versions Request. The related branch is at https://github.com/ruig2/KafkaRustCodec/tree/rui/request_api_versions . Challenges I got: lifetimes and types (Self, traits, and structs) in Rust can be confusing, and I'm still reading tutorials.
 
 * Make a very first decision about Kafka codec (which Kafka client to apply, or we need to implement our own codec) => we need to implement our own because existing ones are not super suitable to our situation.
 
