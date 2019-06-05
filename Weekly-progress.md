@@ -1,6 +1,10 @@
 # Plan for the current week (2019/05/27 - 2019/06/03)
 * Continue on the Rust codec at https://github.com/ruig2/KafkaRustCodec/tree/rui/request_api_versions 
 
+Challenges and how I handled them:
+* When decoding, it is not possible to control the lifetime of `str` or `&str` in Rust and we need to use it in the Kafka requests later. Instead, we can use `String`.
+* Lifetimes in Rust is super confusing. In the beginning, I thought it was some kind of smart pointer and by claiming a variable `'a` we add one to the reference counter. Later, I learned that it was just a compile-time type check.
+
 
 # Past weeks
 
