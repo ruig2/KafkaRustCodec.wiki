@@ -4,7 +4,7 @@
 Challenges and how I handled them:
 * When decoding, it is not possible to control the lifetime of `str` or `&str` in Rust and we need to use it in the Kafka requests later. Instead, we can use `String`.
 * Lifetimes in Rust is super confusing. In the beginning, I thought it was some kind of smart pointer and by claiming a variable `'a` we add one to the reference counter. Later, I learned that it was just a compile-time type check.
-
+* `move` is a key concept in Rust about lifetimes management and details are given at https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html .
 
 # Past weeks
 
