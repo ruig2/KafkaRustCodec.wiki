@@ -1,8 +1,11 @@
-# Plan for the current week (2019/06/11 - 2019/06/18)
-* Continue on the Rust codec at https://github.com/ruig2/KafkaRustCodec/tree/rui/request_api_versions 
-
+# Plan for the current week
+* Continue on the Rust codec design
 
 # Past weeks
+
+## 2019/06/11 - 2019/06/18
+* Read Rust tutorial about Box and the string parse part;
+* Re-design the codec with the idea of Box and string parse to make it more dynamic and brief; the PR is still in progress, and I’ll try to send it ASAP.
 
 ## 2019/06/04 - 2019/06/10
 * Continue on the Rust codec at https://github.com/ruig2/KafkaRustCodec/tree/rui/request_api_versions 
