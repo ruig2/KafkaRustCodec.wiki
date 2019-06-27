@@ -1,7 +1,11 @@
-# Plan for the current week
-* Continue on the Rust codec design
+# Plan for the current week (2019/06/23 - 2019/06/29)
+* Add one more Kafka request and response;
+* Add tests;
+* Polish error codes
 
 # Past weeks
+## 2019/06/19 - 2019/06/26
+* Merged the codec design with enum;
 
 ## 2019/06/11 - 2019/06/18
 * Read Rust tutorial about Box and the string parse part;
